@@ -29,6 +29,4 @@ It includes:
 See [PROGRESS.md](PROGRESS.md).
 
 ## My Learning Goal
-
-Write a few sentences about what you
-want to achieve through this course.
+Looking forward to learning code from basics to advanced level. Want to solve brainstorming problems and know real world application.
