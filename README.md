@@ -5,13 +5,13 @@ Welcome to my programming practice repository!
 
 ## Student Information
 
-- **Name:**
-- **Student ID:**
-- **Section:**
+- **Name:Afsana Siddika Raisa**
+- **Student ID:0112620491**
+- **Section:O**
 - **Course:** CSE 1112
 - **Course Title:** Structured Programming Language Laboratory
 - **Trimester:**
-- **Instructor:**
+- **Instructor:Hamudi Hasan Sonet**
 
 ## About This Repository
 
