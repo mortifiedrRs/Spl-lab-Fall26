@@ -1,10 +1,10 @@
 
-# Week 01 – Weekly Practice Log
+# Week 05 – Weekly Practice Log
 
 ## Topics Covered
-- 
-- 
-- 
+- Function
+- Array
+- String
 
 ## Practice Summary
 
