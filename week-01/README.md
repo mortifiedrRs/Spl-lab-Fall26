@@ -11,8 +11,8 @@
 | Description | Count |
 |---|---|
 | Problems assigned | |
-| Problems attempted | |
-| Problems solved | |
+| Problems attempted |13 |
+| Problems solved |7 |
 
 ## Problem List
 
@@ -24,12 +24,11 @@
 
 ## Key Learning Points
 
-1.
-2.
-3.
+1.Array properties.
+2.String properties.
+3.Pointers.
 
 ## Challenges Faced
 
-Write about the concepts or problems
-you found difficult.
+I still find function difficult, to call and define properly.
 
