@@ -3,7 +3,10 @@
 
 | Problem | Error Type | What Went Wrong? | How I Fixed It |
 |---|---|---|---|
-| | Syntax | | |
+| 1. used ; in parameter declaration of header.
+2. error in array loop count.
+| Syntax | | Fixed it.
+Fixed it|
 | | Logical | | |
 | | Runtime | | |
 
