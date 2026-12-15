@@ -1,1 +1,14 @@
+# Week 06 – Error Log
 
+| Problem | Error Type | What Went Wrong? | How I Fixed It |
+|---|---|---|---|
+| 1. wrong pronunciation of keyword.| Syntax |no output | Used correct spelling.|
+| 1. wrong formula(a+b/2).2.Used semicolon after loop.| Logical |Wrong result. No output.| Used parenthesis.Removed it|
+| 1.Missing return value of a function.2. Forgot prototype.3.Wrong operation of array inside loop.4. used sizeof() wrong. 5. Used a long string but array was less. | Runtime |No output or output crash. | Gave return value.Corrected it.Used correct one. Corrected it.Corrected it.|
+## My Most Important Mistake
+
+All the mistakes in array and string.
+
+## How I Will Avoid It Next Time
+
+Try to use the right way.
