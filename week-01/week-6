@@ -7,7 +7,7 @@
 | 1.Missing return value of a function.2. Forgot prototype.3.Wrong operation of array inside loop.4. used sizeof() wrong. 5. Used a long string but array was less. | Runtime |No output or output crash. | Gave return value.Corrected it.Used correct one. Corrected it.Corrected it.|
 ## My Most Important Mistake
 
-All the mistakes in array and string.
+All the mistakes in functions, arrays and string.
 
 ## How I Will Avoid It Next Time
 
